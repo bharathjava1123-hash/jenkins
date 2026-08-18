@@ -18,6 +18,7 @@ pipeline {
         stage('Deploy') {
             steps {
                sh 'echo Deploy step'
+               error "echo error"
 
             }
         }
@@ -26,7 +27,7 @@ pipeline {
     post{
 
         always{
-            
+
            echo "always execute"
         }
         success{
