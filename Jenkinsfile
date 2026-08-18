@@ -18,7 +18,7 @@ pipeline {
         stage('Deploy') {
             steps {
                sh 'echo Deploy step'
-               error "echo error"
+               //error "echo error"
 
             }
         }
